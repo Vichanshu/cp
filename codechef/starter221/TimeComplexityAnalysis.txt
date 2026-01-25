@@ -1,0 +1,21 @@
+MergeSort:-
+
+BestCase: O(nlogn)
+AverageCase: O(nlogn)
+WorstCase: O(nlogn)
+
+
+
+QuickSort:-
+
+BestCase: O(nlogn)
+AverageCase: O(nlogn)
+WorstCase: O(n^2)
+
+
+
+Strassen's Algorithm:-
+
+BestCase: O(n^log7)
+AverageCase: O(n^log7)
+WorstCase: O(n^log7)

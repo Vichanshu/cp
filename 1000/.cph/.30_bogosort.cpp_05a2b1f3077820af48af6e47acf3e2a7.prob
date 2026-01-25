@@ -1,0 +1,1 @@
+{"name":"Local: 30_bogosort","url":"c:\\Users\\vicha\\Desktop\\cp - Copy\\1000\\30_bogosort.cpp","tests":[{"id":1753216189809,"input":"3\n1\n7\n4\n1 1 3 5\n6\n3 2 1 5 6 4\n","output":"7\n1 5 1 3\n2 4 6 1 3 5\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\vicha\\Desktop\\cp - Copy\\1000\\30_bogosort.cpp","group":"local","local":true}

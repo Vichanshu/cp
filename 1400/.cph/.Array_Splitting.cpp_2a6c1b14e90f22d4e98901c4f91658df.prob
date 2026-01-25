@@ -1,0 +1,1 @@
+{"name":"Local: Array_Splitting","url":"d:\\Vichi\\cp - Copy\\1400\\Array_Splitting.cpp","tests":[{"id":1767282133079,"input":"6 3\n4 8 15 16 23 42","output":"12"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Vichi\\cp - Copy\\1400\\Array_Splitting.cpp","group":"local","local":true}

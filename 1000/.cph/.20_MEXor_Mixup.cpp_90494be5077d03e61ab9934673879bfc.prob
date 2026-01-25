@@ -1,0 +1,1 @@
+{"name":"Local: 20_MEXor_Mixup","url":"c:\\Users\\vicha\\Desktop\\cp - Copy\\1000\\20_MEXor_Mixup.cpp","tests":[{"id":1752125350874,"input":"5\n1 1\n2 1\n2 0\n1 10000\n2 10000\n","output":"3\n2\n3\n2\n3\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\vicha\\Desktop\\cp - Copy\\1000\\20_MEXor_Mixup.cpp","group":"local","local":true}

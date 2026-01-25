@@ -1,0 +1,1 @@
+{"name":"Local: 25","url":"d:\\Vichi\\cp - Copy\\1100\\25.cpp","tests":[{"id":1766782300139,"input":"5\naba\nabb\nabc\naaaaa\nabcba\n","output":"YES\nNO\nYES\nYES\nNO\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Vichi\\cp - Copy\\1100\\25.cpp","group":"local","local":true}

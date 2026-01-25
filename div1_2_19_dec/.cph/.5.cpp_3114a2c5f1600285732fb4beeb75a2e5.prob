@@ -1,0 +1,1 @@
+{"name":"Local: 5","url":"d:\\Vichi\\cp - Copy\\div1_2_19_dec\\5.cpp","tests":[{"id":1766506579006,"input":"3\n3\n5 7 9\n2\n2 3\n7\n11 74 5 22 52 97 82\n","output":"5\n2\n6\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Vichi\\cp - Copy\\div1_2_19_dec\\5.cpp","group":"local","local":true}

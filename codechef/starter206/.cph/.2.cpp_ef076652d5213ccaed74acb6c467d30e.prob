@@ -1,0 +1,1 @@
+{"name":"Local: 2","url":"c:\\Users\\vicha\\Desktop\\cp - Copy\\starter206\\2.cpp","tests":[{"id":1759329237656,"input":"3\n3 3\n1 100 5\n3 1\n1 100 5\n4 2\n9 2 5 8","output":"106\n100\n17"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\vicha\\Desktop\\cp - Copy\\starter206\\2.cpp","group":"local","local":true}
