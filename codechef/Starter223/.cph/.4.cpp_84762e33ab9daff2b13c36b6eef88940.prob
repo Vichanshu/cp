@@ -1,0 +1,1 @@
+{"name":"Local: 4","url":"d:\\Vichi\\cp - Copy\\codechef\\Starter223\\4.cpp","tests":[{"id":1769613996444,"input":"4\n3\n1 2 2\n1 3 2\n3\n1 2 2\n1 2 3\n1\n6\n3\n2\n1 2\n2 3","output":"Yes\nNo\nNo\nYes"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Vichi\\cp - Copy\\codechef\\Starter223\\4.cpp","group":"local","local":true}
