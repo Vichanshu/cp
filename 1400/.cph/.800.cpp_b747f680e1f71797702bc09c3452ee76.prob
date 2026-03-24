@@ -1,0 +1,1 @@
+{"name":"Local: 800","url":"/home/vichanshu/Desktop/cp/1400/800.cpp","tests":[{"id":1774077768146,"input":"5\n4\namir rima amin nima\n1\ncodeforces\n3\na ab abc\n2\nab a\n2\nba b","output":"aminamirrimanima\ncodeforces\naababc\naab\nbab"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/vichanshu/Desktop/cp/1400/800.cpp","group":"local","local":true}
