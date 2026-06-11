@@ -1,0 +1,1 @@
+{"name":"Local: 9","url":"/home/vichanshu/Desktop/cp/1500/9.cpp","tests":[{"id":1781187429436,"input":"4\n7\n11\n240\n17179869184\n","output":"2\n3\n4\n1\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/vichanshu/Desktop/cp/1500/9.cpp","group":"local","local":true}
