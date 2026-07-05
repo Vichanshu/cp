@@ -52,29 +52,37 @@ int main() {
     while (t--) {
         ll n;
         cin>>n;
-        map<ll,ll,greater<int>> mp;
+        map<ll,ll> mp;
         f(i,0,n){
-            ll c;
-            cin>>c;
-            mp[c]++;
+            ll temp;
+            cin>>temp;
+            mp[temp]++;
         }
 
-        ll k=0;
-        vector<ll> ans;
-        int prev=1e9;
+        vector<ll> a;
         for(auto it:mp){
-            if(it.second==prev){
-                ans.push_back(max(0LL,it.second-1));
-                prev=max(0LL,it.second-1);
+            a.push_back(it.second);
+        }
+
+
+        sort(all(a),greater<ll>());
+        // print(a);
+
+        int prev=1e9;
+        vector<ll> ans;
+        for(auto it:a){
+            if(prev>it){
+                ans.push_back(it);
+                prev=it;
             }
-            else if(prev!=0){
-                ans.push_back(it.second);
-                prev=it.second;
+            else{
+                ans.push_back(max(0,prev-1));
+                prev=max(0,prev-1);
+                if(prev<=0) break;
             }
         }
+
         cout<<accumulate(all(ans),0LL)<<endl;
-
-
     }
     return 0;
 }
