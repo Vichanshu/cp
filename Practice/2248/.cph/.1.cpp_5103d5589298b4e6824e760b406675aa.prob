@@ -1,0 +1,1 @@
+{"name":"Local: 1","url":"/home/vichanshu/Desktop/cp/Practice/2248/1.cpp","tests":[{"id":1785753382787,"input":"4\n101\n11001\n0010\n0101010000010100100101\n","output":"1\n101\n00\n01010000010100100101\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/vichanshu/Desktop/cp/Practice/2248/1.cpp","group":"local","local":true}

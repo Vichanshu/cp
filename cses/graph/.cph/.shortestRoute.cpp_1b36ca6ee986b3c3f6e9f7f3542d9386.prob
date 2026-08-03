@@ -1,0 +1,1 @@
+{"name":"Local: shortestRoute","url":"/home/vichanshu/Desktop/cp/cses/graph/shortestRoute.cpp","tests":[{"id":1784655105258,"input":"3 4\n1 2 6\n1 3 2\n3 2 3\n1 3 4","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/vichanshu/Desktop/cp/cses/graph/shortestRoute.cpp","group":"local","local":true}

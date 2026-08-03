@@ -1,0 +1,1 @@
+{"name":"Local: countingrooms","url":"/home/vichanshu/Desktop/cp/cses/graph/countingrooms.cpp","tests":[{"id":1784431770825,"input":"5 8\n########\n#..#...#\n####.#.#\n#..#...#\n########","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/vichanshu/Desktop/cp/cses/graph/countingrooms.cpp","group":"local","local":true}
