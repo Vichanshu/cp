@@ -71,15 +71,18 @@ int main() {
             noOfOnesInT[i]=noOfOnesInT[i-1]+(t[i-1]=='1'?1:0);
 
         }
-
         while(q--){
             int l,r;
             cin>>l>>r;
-
-            if((noOfZeroesInS[r]-noOfZeroesInS[l-1])==0 ||
+            if(
+                ((noOfZeroesInS[r]-noOfZeroesInS[l-1])==0 ||
                 (noOfOnesInS[r]-noOfOnesInS[l-1])==0 ||
                 (noOfZeroesInT[r]-noOfZeroesInT[l-1])==0 ||
-                (noOfOnesInS[r]-noOfOnesInT[l-1])==0
+                (noOfOnesInT[r]-noOfOnesInT[l-1])==0)
+                &&
+                ((noOfZeroesInS[r]-noOfZeroesInS[l-1])==(noOfOnesInT[r]-noOfOnesInT[l-1])||
+                    (noOfOnesInS[r]-noOfOnesInS[l-1])==(noOfZeroesInT[r]-noOfZeroesInT[l-1])
+                )
             ){
                 cout<<"NO"<<endl;
             }
@@ -87,8 +90,6 @@ int main() {
                 cout<<"YES"<<endl;
             }
         }
-
-
     }
     return 0;
 }
