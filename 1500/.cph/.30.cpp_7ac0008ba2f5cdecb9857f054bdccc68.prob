@@ -1,0 +1,1 @@
+{"name":"Local: 30","url":"/home/vichanshu/Desktop/cp/1500/30.cpp","tests":[{"id":1789625639257,"input":"3\n1 2\n2 3\n4 5\n","output":""},{"id":1789625661573,"input":"4\n1 2\n2 3\n2 3\n1 2\n","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/vichanshu/Desktop/cp/1500/30.cpp","group":"local","local":true}
